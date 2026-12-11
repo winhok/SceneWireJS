@@ -1,9 +1,10 @@
 import { expect, test } from 'vitest';
 import { readFileSync, existsSync } from 'node:fs';
 import { quickStart } from './quick-start';
-test('README, onboarding and website retain the identical complete-project recipe', () => {
+test('both READMEs, onboarding and website retain the identical complete-project recipe', () => {
   for (const path of [
     '../../README.md',
+    '../../README.zh-CN.md',
     '../../docs/onboarding.md',
     '../../docs/internal-audit/post-v13-agent-adoption/overrides/README.md',
   ]) {

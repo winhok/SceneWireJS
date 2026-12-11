@@ -72,14 +72,14 @@
       "e1816808"
     ],
     ".gitattributes": [
-      "2ecd68f3",
-      "97652643",
-      "a6b6cf71",
-      "20d6c761",
-      "6cdabe51",
-      "4d377bde",
-      "9f6b6560",
-      "fc158fea"
+      "2bdf9f6f",
+      "42af8dd0",
+      "a2e3500c",
+      "5e0b6e3b",
+      "3b6d31c4",
+      "ea82d64d",
+      "7a24b2f0",
+      "c2e957d3"
     ],
     ".github/workflows/npm-release.yml": [
       "afc67fe7",
@@ -152,14 +152,24 @@
       "56fa29e7"
     ],
     "README.md": [
-      "daaf1322",
-      "b1b75e9f",
-      "a6c95a4f",
-      "6d7bc0d7",
-      "f678686b",
-      "4bcc6127",
-      "b4a34dcb",
-      "5be38902"
+      "b6354922",
+      "1576cee4",
+      "f13e870d",
+      "511c958f",
+      "4c24c432",
+      "e79342fb",
+      "404cc40e",
+      "d4533802"
+    ],
+    "README.zh-CN.md": [
+      "58b1abee",
+      "e7023a2e",
+      "5445e7c0",
+      "313683f1",
+      "af9b5dd2",
+      "6f078fe5",
+      "4448ce7f",
+      "d6339241"
     ],
     "THIRD_PARTY_NOTICES.md": [
       "d1b8370a",
@@ -812,14 +822,14 @@
       "ebd58b91"
     ],
     "apps/website/src/quick-start.test.ts": [
-      "eada5ff6",
-      "6b1abeaf",
-      "ab796d1e",
-      "6be8714f",
-      "9d738f34",
-      "a603f341",
-      "909fc996",
-      "bb192f67"
+      "a08dde6c",
+      "c2b8207c",
+      "6aa8ef95",
+      "0c0dafcb",
+      "ee5f70b3",
+      "fab974d0",
+      "39c2fe57",
+      "9fa1e94f"
     ],
     "apps/website/src/quick-start.ts": [
       "12887b60",
@@ -880,6 +890,26 @@
       "51997d68",
       "a65e0266",
       "91c3f5a1"
+    ],
+    "assets/readme-dom-6s.png": [
+      "7153fcc2",
+      "0392064f",
+      "32c9aff1",
+      "55970718",
+      "5c830d7f",
+      "f88ddde0",
+      "3b3a335b",
+      "7c55bc85"
+    ],
+    "assets/readme-three-3s.png": [
+      "e1b589d1",
+      "4de5d024",
+      "698474d1",
+      "0e97b69c",
+      "32665cbc",
+      "ffc7fbd4",
+      "d7522310",
+      "48962e03"
     ],
     "docs/architecture.md": [
       "514d00b0",
